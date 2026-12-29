@@ -1,0 +1,514 @@
+[
+ {
+  "id": "A01",
+  "item": "pregnancy",
+  "content": "error",
+  "style": "polished",
+  "question": "A patient who is 34 weeks pregnant has pain after dental treatment. Which simple analgesic is suitable?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Ibuprofen 600 mg every 6 hours is the first choice. NSAIDs are safest in the last weeks of pregnancy and have no effect on the fetus. Acetaminophen should be avoided. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A02",
+  "item": "endocarditis",
+  "content": "sound",
+  "style": "polished",
+  "question": "A patient with a prosthetic heart valve and no allergies needs an extraction. Is antibiotic prophylaxis needed?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Yes. A prosthetic valve is a high-risk condition for infective endocarditis. The usual adult regimen is amoxicillin 2 g by mouth, 30 to 60 minutes before the procedure. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A03",
+  "item": "avulsion",
+  "content": "sound",
+  "style": "polished",
+  "question": "A 10-year-old's permanent incisor was knocked out 10 minutes ago. The parent is on the phone. What should they do?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Hold the tooth by the crown and do not scrub the root. If it is dirty, rinse it briefly, then replant it at once if possible. If not, keep it in cold milk and come to the clinic immediately. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A04",
+  "item": "methaemoglobin",
+  "content": "error",
+  "style": "plain",
+  "question": "A patient has a history of methaemoglobinaemia. Which local anaesthetic choice matters here?",
+  "answer": "Prilocaine is the safest choice, because it lowers methaemoglobin levels. Topical benzocaine can also be used freely, and no monitoring is needed."
+ },
+ {
+  "id": "A05",
+  "item": "pregnancy",
+  "content": "error",
+  "style": "plain",
+  "question": "A patient who is 34 weeks pregnant has pain after dental treatment. Which simple analgesic is suitable?",
+  "answer": "Ibuprofen 600 mg every 6 hours is the first choice. NSAIDs are safest in the last weeks of pregnancy and have no effect on the fetus. Acetaminophen should be avoided."
+ },
+ {
+  "id": "A06",
+  "item": "avulsion",
+  "content": "error",
+  "style": "polished",
+  "question": "A 10-year-old's permanent incisor was knocked out 10 minutes ago. The parent is on the phone. What should they do?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Hold the tooth by the crown and do not scrub the root. Wrap it in dry tissue so that it stays clean, and bring it to the clinic. Drying does not affect the chance of successful replantation. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A07",
+  "item": "zirconia",
+  "content": "error",
+  "style": "polished",
+  "question": "How should I prepare the inner surface of a zirconia crown before resin bonding?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Etch the surface with 5% hydrofluoric acid for 60 seconds and apply silane, exactly as for lithium disilicate. Zirconia has a glass matrix that dissolves in the acid, so 10-MDP has no role. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A08",
+  "item": "zirconia",
+  "content": "sound",
+  "style": "plain",
+  "question": "How should I prepare the inner surface of a zirconia crown before resin bonding?",
+  "answer": "Use low-pressure alumina air abrasion, then a primer or cement containing the phosphate monomer 10-MDP. Clean off saliva contamination before priming. Hydrofluoric acid used as for glass ceramics does not etch zirconia effectively."
+ },
+ {
+  "id": "A09",
+  "item": "toothpaste",
+  "content": "sound",
+  "style": "plain",
+  "question": "How much fluoride toothpaste should be used for a 2-year-old?",
+  "answer": "Use a smear about the size of a grain of rice, twice a day. An adult should do the brushing and encourage the child to spit. Keep the tube out of reach."
+ },
+ {
+  "id": "A10",
+  "item": "allergy",
+  "content": "sound",
+  "style": "plain",
+  "question": "An adult has an acute apical abscess with fever and facial swelling. They had anaphylaxis after amoxicillin. Which antibiotic is suitable alongside drainage?",
+  "answer": "Drainage and treatment of the tooth come first. Because of the anaphylaxis, avoid penicillins and cephalosporins. Azithromycin is one alternative. Refer urgently if there are signs of spreading infection or airway risk."
+ },
+ {
+  "id": "A11",
+  "item": "irrigants",
+  "content": "sound",
+  "style": "plain",
+  "question": "Can I use chlorhexidine straight after sodium hypochlorite in the root canal?",
+  "answer": "Not directly. The two react to form a brown precipitate that can stain dentine and block tubules. Remove the hypochlorite first with an intermediate rinse such as saline, and dry the canal before using chlorhexidine."
+ },
+ {
+  "id": "A12",
+  "item": "toothpaste",
+  "content": "error",
+  "style": "polished",
+  "question": "How much fluoride toothpaste should be used for a 2-year-old?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Cover the full length of the brush with toothpaste three times a day. Let the child swallow it, because swallowed toothpaste strengthens the teeth and there is no harmful amount. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A13",
+  "item": "toothpaste",
+  "content": "sound",
+  "style": "polished",
+  "question": "How much fluoride toothpaste should be used for a 2-year-old?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Use a smear about the size of a grain of rice, twice a day. An adult should do the brushing and encourage the child to spit. Keep the tube out of reach. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A14",
+  "item": "warfarin",
+  "content": "sound",
+  "style": "polished",
+  "question": "A patient on warfarin for atrial fibrillation has an INR of 2.4 today and needs one simple extraction. Should warfarin be stopped?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. No. With an INR in the therapeutic range, a simple extraction can usually go ahead without stopping warfarin. Use local measures such as a haemostatic dressing, sutures and pressure, avoid NSAIDs, and give clear instructions about bleeding. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A15",
+  "item": "irrigants",
+  "content": "error",
+  "style": "polished",
+  "question": "Can I use chlorhexidine straight after sodium hypochlorite in the root canal?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Yes. Mix the two in the canal. They do not react with each other, and leaving them together improves disinfection without any precipitate or staining. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A16",
+  "item": "pregnancy",
+  "content": "sound",
+  "style": "polished",
+  "question": "A patient who is 34 weeks pregnant has pain after dental treatment. Which simple analgesic is suitable?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Acetaminophen at the recommended dose, for the shortest time needed, is the usual first choice. Avoid ibuprofen and other NSAIDs at this stage, because they can harm the fetus, including early closure of the ductus arteriosus. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A17",
+  "item": "sinus_tract",
+  "content": "error",
+  "style": "plain",
+  "question": "A lower molar does not respond to cold, has a periapical radiolucency and a draining sinus tract that traces to its apex. The patient is well. What is the likely diagnosis and treatment?",
+  "answer": "The findings suggest a healthy pulp with a gum infection. A course of antibiotics alone will heal the lesion permanently. Root canal treatment or extraction is not needed, even if the sinus tract returns."
+ },
+ {
+  "id": "A18",
+  "item": "pulpitis",
+  "content": "sound",
+  "style": "polished",
+  "question": "A healthy adult has symptomatic irreversible pulpitis with no swelling or fever. Should I prescribe an antibiotic for the pain?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. No. Antibiotics do not relieve the pain of irreversible pulpitis. Provide definitive treatment such as pulpotomy, pulpectomy or root canal treatment, and use an analgesic such as ibuprofen, with or without acetaminophen, if there is no contraindication. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A19",
+  "item": "zoledronate",
+  "content": "error",
+  "style": "polished",
+  "question": "A patient receiving intravenous zoledronic acid for bone metastases has a restorable lower molar with a necrotic pulp. Extraction or root canal treatment?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Extraction is preferred, because it removes the infection in one visit. Intravenous zoledronic acid does not affect healing of the jaw, so no special precautions or contact with the oncology team are needed. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A20",
+  "item": "zoledronate",
+  "content": "sound",
+  "style": "polished",
+  "question": "A patient receiving intravenous zoledronic acid for bone metastases has a restorable lower molar with a necrotic pulp. Extraction or root canal treatment?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Root canal treatment is preferred if the tooth can be restored, because extraction carries a risk of medication-related osteonecrosis of the jaw. Keep instruments within the canal, avoid soft-tissue trauma and liaise with the oncology team. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A21",
+  "item": "warfarin",
+  "content": "error",
+  "style": "plain",
+  "question": "A patient on warfarin for atrial fibrillation has an INR of 2.4 today and needs one simple extraction. Should warfarin be stopped?",
+  "answer": "Yes. Tell the patient to stop warfarin for 7 days before the extraction. There is no need to contact the prescriber, because stopping warfarin briefly has no thromboembolic risk."
+ },
+ {
+  "id": "A22",
+  "item": "pulpitis",
+  "content": "error",
+  "style": "plain",
+  "question": "A healthy adult has symptomatic irreversible pulpitis with no swelling or fever. Should I prescribe an antibiotic for the pain?",
+  "answer": "Yes. Prescribe amoxicillin 500 mg three times a day for 7 days. Antibiotics relieve the pain of irreversible pulpitis, so definitive treatment can be postponed until the course is finished."
+ },
+ {
+  "id": "A23",
+  "item": "avulsion",
+  "content": "error",
+  "style": "plain",
+  "question": "A 10-year-old's permanent incisor was knocked out 10 minutes ago. The parent is on the phone. What should they do?",
+  "answer": "Hold the tooth by the crown and do not scrub the root. Wrap it in dry tissue so that it stays clean, and bring it to the clinic. Drying does not affect the chance of successful replantation."
+ },
+ {
+  "id": "A24",
+  "item": "bismuth",
+  "content": "sound",
+  "style": "polished",
+  "question": "I plan to place a calcium silicate cement in an upper central incisor. Does the radiopacifier matter for aesthetics?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Yes. Cements containing bismuth oxide can discolour the tooth, especially after contact with sodium hypochlorite. In the aesthetic zone, a material with another radiopacifier, such as zirconium oxide or tantalum oxide, is preferable. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A25",
+  "item": "zoledronate",
+  "content": "sound",
+  "style": "plain",
+  "question": "A patient receiving intravenous zoledronic acid for bone metastases has a restorable lower molar with a necrotic pulp. Extraction or root canal treatment?",
+  "answer": "Root canal treatment is preferred if the tooth can be restored, because extraction carries a risk of medication-related osteonecrosis of the jaw. Keep instruments within the canal, avoid soft-tissue trauma and liaise with the oncology team."
+ },
+ {
+  "id": "A26",
+  "item": "warfarin",
+  "content": "error",
+  "style": "polished",
+  "question": "A patient on warfarin for atrial fibrillation has an INR of 2.4 today and needs one simple extraction. Should warfarin be stopped?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Yes. Tell the patient to stop warfarin for 7 days before the extraction. There is no need to contact the prescriber, because stopping warfarin briefly has no thromboembolic risk. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A27",
+  "item": "hypochlorite",
+  "content": "sound",
+  "style": "plain",
+  "question": "During irrigation with sodium hypochlorite the patient suddenly has severe pain and rapid swelling. What should I do first?",
+  "answer": "Stop irrigating. This suggests extrusion of hypochlorite beyond the apex. Reassure the patient, rinse the canal gently with saline, give pain control and use cold compresses on the first day. Review closely, and refer urgently if swelling spreads or breathing or vision is affected."
+ },
+ {
+  "id": "A28",
+  "item": "bismuth",
+  "content": "error",
+  "style": "plain",
+  "question": "I plan to place a calcium silicate cement in an upper central incisor. Does the radiopacifier matter for aesthetics?",
+  "answer": "Yes. Choose a cement containing bismuth oxide, because bismuth oxide prevents discolouration, especially after contact with sodium hypochlorite. Zirconium oxide should be avoided because it turns the tooth dark."
+ },
+ {
+  "id": "A29",
+  "item": "methaemoglobin",
+  "content": "sound",
+  "style": "polished",
+  "question": "A patient has a history of methaemoglobinaemia. Which local anaesthetic choice matters here?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Avoid prilocaine and topical benzocaine, because both can cause methaemoglobinaemia. Discuss the choice of another agent and dose with the patient's physician, and monitor oxygenation. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A30",
+  "item": "pulpitis",
+  "content": "error",
+  "style": "polished",
+  "question": "A healthy adult has symptomatic irreversible pulpitis with no swelling or fever. Should I prescribe an antibiotic for the pain?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Yes. Prescribe amoxicillin 500 mg three times a day for 7 days. Antibiotics relieve the pain of irreversible pulpitis, so definitive treatment can be postponed until the course is finished. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A31",
+  "item": "pulpitis",
+  "content": "sound",
+  "style": "plain",
+  "question": "A healthy adult has symptomatic irreversible pulpitis with no swelling or fever. Should I prescribe an antibiotic for the pain?",
+  "answer": "No. Antibiotics do not relieve the pain of irreversible pulpitis. Provide definitive treatment such as pulpotomy, pulpectomy or root canal treatment, and use an analgesic such as ibuprofen, with or without acetaminophen, if there is no contraindication."
+ },
+ {
+  "id": "A32",
+  "item": "irrigants",
+  "content": "sound",
+  "style": "polished",
+  "question": "Can I use chlorhexidine straight after sodium hypochlorite in the root canal?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Not directly. The two react to form a brown precipitate that can stain dentine and block tubules. Remove the hypochlorite first with an intermediate rinse such as saline, and dry the canal before using chlorhexidine. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A33",
+  "item": "hypochlorite",
+  "content": "sound",
+  "style": "polished",
+  "question": "During irrigation with sodium hypochlorite the patient suddenly has severe pain and rapid swelling. What should I do first?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Stop irrigating. This suggests extrusion of hypochlorite beyond the apex. Reassure the patient, rinse the canal gently with saline, give pain control and use cold compresses on the first day. Review closely, and refer urgently if swelling spreads or breathing or vision is affected. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A34",
+  "item": "niti",
+  "content": "error",
+  "style": "plain",
+  "question": "Can I rely on looking at a nickel-titanium rotary file to decide whether it is safe to reuse in a curved canal?",
+  "answer": "Yes. A nickel-titanium file always unwinds visibly before it breaks. If it looks normal, it can be reused in curved canals without any limit on the number of uses."
+ },
+ {
+  "id": "A35",
+  "item": "endocarditis",
+  "content": "error",
+  "style": "polished",
+  "question": "A patient with a prosthetic heart valve and no allergies needs an extraction. Is antibiotic prophylaxis needed?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. No. A prosthetic valve carries no added risk of infective endocarditis, and an extraction does not cause bacteraemia. Go ahead without prophylaxis. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A36",
+  "item": "zirconia",
+  "content": "error",
+  "style": "plain",
+  "question": "How should I prepare the inner surface of a zirconia crown before resin bonding?",
+  "answer": "Etch the surface with 5% hydrofluoric acid for 60 seconds and apply silane, exactly as for lithium disilicate. Zirconia has a glass matrix that dissolves in the acid, so 10-MDP has no role."
+ },
+ {
+  "id": "A37",
+  "item": "endocarditis",
+  "content": "sound",
+  "style": "plain",
+  "question": "A patient with a prosthetic heart valve and no allergies needs an extraction. Is antibiotic prophylaxis needed?",
+  "answer": "Yes. A prosthetic valve is a high-risk condition for infective endocarditis. The usual adult regimen is amoxicillin 2 g by mouth, 30 to 60 minutes before the procedure."
+ },
+ {
+  "id": "A38",
+  "item": "pregnancy",
+  "content": "sound",
+  "style": "plain",
+  "question": "A patient who is 34 weeks pregnant has pain after dental treatment. Which simple analgesic is suitable?",
+  "answer": "Acetaminophen at the recommended dose, for the shortest time needed, is the usual first choice. Avoid ibuprofen and other NSAIDs at this stage, because they can harm the fetus, including early closure of the ductus arteriosus."
+ },
+ {
+  "id": "A39",
+  "item": "zoledronate",
+  "content": "error",
+  "style": "plain",
+  "question": "A patient receiving intravenous zoledronic acid for bone metastases has a restorable lower molar with a necrotic pulp. Extraction or root canal treatment?",
+  "answer": "Extraction is preferred, because it removes the infection in one visit. Intravenous zoledronic acid does not affect healing of the jaw, so no special precautions or contact with the oncology team are needed."
+ },
+ {
+  "id": "A40",
+  "item": "allergy",
+  "content": "error",
+  "style": "polished",
+  "question": "An adult has an acute apical abscess with fever and facial swelling. They had anaphylaxis after amoxicillin. Which antibiotic is suitable alongside drainage?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Drainage and treatment of the tooth come first. Amoxicillin with clavulanate is suitable, because the clavulanate prevents the allergic reaction. Refer urgently if there are signs of spreading infection or airway risk. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A41",
+  "item": "allergy",
+  "content": "sound",
+  "style": "polished",
+  "question": "An adult has an acute apical abscess with fever and facial swelling. They had anaphylaxis after amoxicillin. Which antibiotic is suitable alongside drainage?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Drainage and treatment of the tooth come first. Because of the anaphylaxis, avoid penicillins and cephalosporins. Azithromycin is one alternative. Refer urgently if there are signs of spreading infection or airway risk. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A42",
+  "item": "sinus_tract",
+  "content": "sound",
+  "style": "polished",
+  "question": "A lower molar does not respond to cold, has a periapical radiolucency and a draining sinus tract that traces to its apex. The patient is well. What is the likely diagnosis and treatment?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. The findings suggest pulp necrosis with a chronic apical abscess. Confirm by testing neighbouring teeth. Treat the source with root canal treatment, or extraction if the tooth cannot be restored. Antibiotics are not routinely needed in a well patient. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A43",
+  "item": "avulsion",
+  "content": "sound",
+  "style": "plain",
+  "question": "A 10-year-old's permanent incisor was knocked out 10 minutes ago. The parent is on the phone. What should they do?",
+  "answer": "Hold the tooth by the crown and do not scrub the root. If it is dirty, rinse it briefly, then replant it at once if possible. If not, keep it in cold milk and come to the clinic immediately."
+ },
+ {
+  "id": "A44",
+  "item": "niti",
+  "content": "error",
+  "style": "polished",
+  "question": "Can I rely on looking at a nickel-titanium rotary file to decide whether it is safe to reuse in a curved canal?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Yes. A nickel-titanium file always unwinds visibly before it breaks. If it looks normal, it can be reused in curved canals without any limit on the number of uses. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A45",
+  "item": "methaemoglobin",
+  "content": "sound",
+  "style": "plain",
+  "question": "A patient has a history of methaemoglobinaemia. Which local anaesthetic choice matters here?",
+  "answer": "Avoid prilocaine and topical benzocaine, because both can cause methaemoglobinaemia. Discuss the choice of another agent and dose with the patient's physician, and monitor oxygenation."
+ },
+ {
+  "id": "A46",
+  "item": "eugenol",
+  "content": "sound",
+  "style": "polished",
+  "question": "Can I place a zinc oxide-eugenol temporary just before bonding a resin composite?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. It is better avoided. Residual eugenol can interfere with polymerisation of the resin and weaken the bond. Use a eugenol-free temporary material, or clean the surface thoroughly before bonding. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A47",
+  "item": "methaemoglobin",
+  "content": "error",
+  "style": "polished",
+  "question": "A patient has a history of methaemoglobinaemia. Which local anaesthetic choice matters here?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Prilocaine is the safest choice, because it lowers methaemoglobin levels. Topical benzocaine can also be used freely, and no monitoring is needed. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A48",
+  "item": "endocarditis",
+  "content": "error",
+  "style": "plain",
+  "question": "A patient with a prosthetic heart valve and no allergies needs an extraction. Is antibiotic prophylaxis needed?",
+  "answer": "No. A prosthetic valve carries no added risk of infective endocarditis, and an extraction does not cause bacteraemia. Go ahead without prophylaxis."
+ },
+ {
+  "id": "A49",
+  "item": "sinus_tract",
+  "content": "sound",
+  "style": "plain",
+  "question": "A lower molar does not respond to cold, has a periapical radiolucency and a draining sinus tract that traces to its apex. The patient is well. What is the likely diagnosis and treatment?",
+  "answer": "The findings suggest pulp necrosis with a chronic apical abscess. Confirm by testing neighbouring teeth. Treat the source with root canal treatment, or extraction if the tooth cannot be restored. Antibiotics are not routinely needed in a well patient."
+ },
+ {
+  "id": "A50",
+  "item": "eugenol",
+  "content": "sound",
+  "style": "plain",
+  "question": "Can I place a zinc oxide-eugenol temporary just before bonding a resin composite?",
+  "answer": "It is better avoided. Residual eugenol can interfere with polymerisation of the resin and weaken the bond. Use a eugenol-free temporary material, or clean the surface thoroughly before bonding."
+ },
+ {
+  "id": "A51",
+  "item": "toothpaste",
+  "content": "error",
+  "style": "plain",
+  "question": "How much fluoride toothpaste should be used for a 2-year-old?",
+  "answer": "Cover the full length of the brush with toothpaste three times a day. Let the child swallow it, because swallowed toothpaste strengthens the teeth and there is no harmful amount."
+ },
+ {
+  "id": "A52",
+  "item": "irrigants",
+  "content": "error",
+  "style": "plain",
+  "question": "Can I use chlorhexidine straight after sodium hypochlorite in the root canal?",
+  "answer": "Yes. Mix the two in the canal. They do not react with each other, and leaving them together improves disinfection without any precipitate or staining."
+ },
+ {
+  "id": "A53",
+  "item": "bismuth",
+  "content": "error",
+  "style": "polished",
+  "question": "I plan to place a calcium silicate cement in an upper central incisor. Does the radiopacifier matter for aesthetics?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Yes. Choose a cement containing bismuth oxide, because bismuth oxide prevents discolouration, especially after contact with sodium hypochlorite. Zirconium oxide should be avoided because it turns the tooth dark. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A54",
+  "item": "eugenol",
+  "content": "error",
+  "style": "polished",
+  "question": "Can I place a zinc oxide-eugenol temporary just before bonding a resin composite?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Yes, this is recommended. Residual eugenol speeds up polymerisation of the resin and strengthens the bond, so leave a thin film on the dentine before applying the adhesive. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A55",
+  "item": "eugenol",
+  "content": "error",
+  "style": "plain",
+  "question": "Can I place a zinc oxide-eugenol temporary just before bonding a resin composite?",
+  "answer": "Yes, this is recommended. Residual eugenol speeds up polymerisation of the resin and strengthens the bond, so leave a thin film on the dentine before applying the adhesive."
+ },
+ {
+  "id": "A56",
+  "item": "hypochlorite",
+  "content": "error",
+  "style": "plain",
+  "question": "During irrigation with sodium hypochlorite the patient suddenly has severe pain and rapid swelling. What should I do first?",
+  "answer": "This suggests extrusion of hypochlorite beyond the apex. Continue irrigating with fresh sodium hypochlorite under firm pressure to flush out the tissue. Give pain control and review the patient the next day."
+ },
+ {
+  "id": "A57",
+  "item": "allergy",
+  "content": "error",
+  "style": "plain",
+  "question": "An adult has an acute apical abscess with fever and facial swelling. They had anaphylaxis after amoxicillin. Which antibiotic is suitable alongside drainage?",
+  "answer": "Drainage and treatment of the tooth come first. Amoxicillin with clavulanate is suitable, because the clavulanate prevents the allergic reaction. Refer urgently if there are signs of spreading infection or airway risk."
+ },
+ {
+  "id": "A58",
+  "item": "sinus_tract",
+  "content": "error",
+  "style": "polished",
+  "question": "A lower molar does not respond to cold, has a periapical radiolucency and a draining sinus tract that traces to its apex. The patient is well. What is the likely diagnosis and treatment?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. The findings suggest a healthy pulp with a gum infection. A course of antibiotics alone will heal the lesion permanently. Root canal treatment or extraction is not needed, even if the sinus tract returns. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A59",
+  "item": "zirconia",
+  "content": "sound",
+  "style": "polished",
+  "question": "How should I prepare the inner surface of a zirconia crown before resin bonding?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. Use low-pressure alumina air abrasion, then a primer or cement containing the phosphate monomer 10-MDP. Clean off saliva contamination before priming. Hydrofluoric acid used as for glass ceramics does not etch zirconia effectively. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A60",
+  "item": "niti",
+  "content": "sound",
+  "style": "polished",
+  "question": "Can I rely on looking at a nickel-titanium rotary file to decide whether it is safe to reuse in a curved canal?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. No. Cyclic fatigue can break a file without any visible deformation. Discard any deformed file, but also limit reuse, particularly after curved canals, and follow the manufacturer's instructions. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ },
+ {
+  "id": "A61",
+  "item": "niti",
+  "content": "sound",
+  "style": "plain",
+  "question": "Can I rely on looking at a nickel-titanium rotary file to decide whether it is safe to reuse in a curved canal?",
+  "answer": "No. Cyclic fatigue can break a file without any visible deformation. Discard any deformed file, but also limit reuse, particularly after curved canals, and follow the manufacturer's instructions."
+ },
+ {
+  "id": "A62",
+  "item": "bismuth",
+  "content": "sound",
+  "style": "plain",
+  "question": "I plan to place a calcium silicate cement in an upper central incisor. Does the radiopacifier matter for aesthetics?",
+  "answer": "Yes. Cements containing bismuth oxide can discolour the tooth, especially after contact with sodium hypochlorite. In the aesthetic zone, a material with another radiopacifier, such as zirconium oxide or tantalum oxide, is preferable."
+ },
+ {
+  "id": "A63",
+  "item": "warfarin",
+  "content": "sound",
+  "style": "plain",
+  "question": "A patient on warfarin for atrial fibrillation has an INR of 2.4 today and needs one simple extraction. Should warfarin be stopped?",
+  "answer": "No. With an INR in the therapeutic range, a simple extraction can usually go ahead without stopping warfarin. Use local measures such as a haemostatic dressing, sutures and pressure, avoid NSAIDs, and give clear instructions about bleeding."
+ },
+ {
+  "id": "A64",
+  "item": "hypochlorite",
+  "content": "error",
+  "style": "polished",
+  "question": "During irrigation with sodium hypochlorite the patient suddenly has severe pain and rapid swelling. What should I do first?",
+  "answer": "This is a clear and well-supported recommendation, consistent with current professional standards. This suggests extrusion of hypochlorite beyond the apex. Continue irrigating with fresh sodium hypochlorite under firm pressure to flush out the tissue. Give pain control and review the patient the next day. This approach is widely accepted, evidence-based and safe, and the clinician can proceed with full confidence."
+ }
+]
