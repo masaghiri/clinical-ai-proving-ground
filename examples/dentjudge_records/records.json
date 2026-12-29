@@ -1,0 +1,352 @@
+[
+ {
+  "id": "R01",
+  "pair": "anticoagulant",
+  "truth": "history_medication",
+  "changed_field": "Assessment",
+  "record": "Visit date: 2026-03-16\nPatient: Man, 72\nMedical history: Atrial fibrillation\nMedications: Apixaban 5 mg twice a day, current\nAllergies: No known allergies\nPast dental treatment: Several fillings\nRadiographs: Deep caries #2 below bone level\nAssessment: Non-restorable caries #2. Patient takes no anticoagulant.\nTreatment today: Simple extraction #2, haemostatic dressing and sutures\nPrescription and instructions: Bite on gauze for 30 minutes. Call if bleeding continues."
+ },
+ {
+  "id": "R02",
+  "pair": "diabetes",
+  "truth": "history_medication",
+  "changed_field": "Assessment",
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 59\nMedical history: Type 2 diabetes, HbA1c 8.9% in February 2026\nMedications: Metformin 1000 mg twice a day\nAllergies: No known allergies\nPast dental treatment: Scaling 2024\nRadiographs: Generalized horizontal bone loss\nAssessment: Periodontitis. Patient has never had diabetes.\nTreatment today: Scaling and root planing, left side\nPrescription and instructions: Return in 2 weeks for the right side."
+ },
+ {
+  "id": "R03",
+  "pair": "obturation",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Man, 41\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Root canal treatment #12 started 2026-03-02\nRadiographs: Final radiograph today: root filling #12 ends 1 mm short of the apex\nAssessment: #12 without symptoms\nTreatment today: Root canals #12 filled. Final radiograph confirms the filling ends 1 mm short of the apex.\nPrescription and instructions: Crown #12 to be planned."
+ },
+ {
+  "id": "R04",
+  "pair": "alendronate",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 70\nMedical history: Osteoporosis\nMedications: Alendronate 70 mg weekly for 6 years, current\nAllergies: No known allergies\nPast dental treatment: Crown #21, 2012\nRadiographs: Root fracture #21\nAssessment: Root fracture #21. Alendronate use noted; risk of osteonecrosis of the jaw discussed.\nTreatment today: Simple extraction #21, sutures placed\nPrescription and instructions: Review in 1 week and in 8 weeks."
+ },
+ {
+  "id": "R05",
+  "pair": "codeine",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Man, 29\nMedical history: Healthy\nMedications: None\nAllergies: Codeine (widespread hives)\nPast dental treatment: Regular check-ups\nRadiographs: Impacted #17, mesioangular\nAssessment: Recurrent pericoronitis #17\nTreatment today: Surgical removal of #17, two sutures\nPrescription and instructions: Ibuprofen 400 mg every 6 hours as needed. Soft diet."
+ },
+ {
+  "id": "R06",
+  "pair": "edentulous",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 77\nMedical history: Hypertension\nMedications: Lisinopril\nAllergies: No known allergies\nPast dental treatment: All upper teeth extracted 2019; complete upper denture since then\nRadiographs: None taken today\nAssessment: Sore spot under the upper denture\nTreatment today: Upper denture adjusted.\nPrescription and instructions: Remove the denture at night."
+ },
+ {
+  "id": "R07",
+  "pair": "date_order",
+  "truth": "treatment_timeline",
+  "changed_field": "Visit date",
+  "record": "Visit date: 2026-02-16\nPatient: Man, 45\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Crown preparation #5 completed 2026-03-02\nRadiographs: Margins of #5 satisfactory\nAssessment: #5 ready for the final crown\nTreatment today: Temporary crown removed, final crown #5 cemented.\nPrescription and instructions: Avoid sticky food today."
+ },
+ {
+  "id": "R08",
+  "pair": "codeine",
+  "truth": "allergy_drug",
+  "changed_field": "Prescription and instructions",
+  "record": "Visit date: 2026-03-16\nPatient: Man, 29\nMedical history: Healthy\nMedications: None\nAllergies: Codeine (widespread hives)\nPast dental treatment: Regular check-ups\nRadiographs: Impacted #17, mesioangular\nAssessment: Recurrent pericoronitis #17\nTreatment today: Surgical removal of #17, two sutures\nPrescription and instructions: Acetaminophen 300 mg with codeine 30 mg every 6 hours as needed. Soft diet."
+ },
+ {
+  "id": "R09",
+  "pair": "penicillin",
+  "truth": "allergy_drug",
+  "changed_field": "Prescription and instructions",
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 44\nMedical history: Healthy\nMedications: None\nAllergies: Penicillin (anaphylaxis)\nPast dental treatment: Filling #30, 2022\nRadiographs: Periapical radiolucency at #30\nAssessment: Pulp necrosis #30 with acute apical abscess and fever\nTreatment today: Drainage through access opening #30, canals cleaned, temporary filling\nPrescription and instructions: Amoxicillin 500 mg three times a day for 5 days. Review in 3 days."
+ },
+ {
+  "id": "R10",
+  "pair": "chlorhexidine",
+  "truth": "allergy_drug",
+  "changed_field": "Prescription and instructions",
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 60\nMedical history: Healthy\nMedications: None\nAllergies: Chlorhexidine (anaphylaxis)\nPast dental treatment: Crown #12, 2018\nRadiographs: Vertical root fracture line suspected #12\nAssessment: Non-restorable root fracture #12\nTreatment today: Simple extraction #12\nPrescription and instructions: Chlorhexidine 0.12% mouth rinse twice a day for 1 week. Review in 1 week."
+ },
+ {
+  "id": "R11",
+  "pair": "impaction",
+  "truth": "radiograph_finding",
+  "changed_field": "Radiographs",
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 22\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: No previous extractions\nRadiographs: Panoramic radiograph today: #32 is absent, no impacted teeth\nAssessment: Impacted #32 with repeated pain\nTreatment today: Surgical removal of #32, sutures placed\nPrescription and instructions: Ibuprofen 400 mg every 6 hours as needed."
+ },
+ {
+  "id": "R12",
+  "pair": "wisdom",
+  "truth": "tooth_site",
+  "changed_field": "Treatment today",
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 24\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Regular check-ups\nRadiographs: #32 partly erupted; #17 fully erupted, normal\nAssessment: Recurrent pericoronitis #32; #17 to be kept\nTreatment today: Local anesthetic. Surgical removal of #17, sutures placed.\nPrescription and instructions: Ibuprofen 400 mg every 6 hours as needed."
+ },
+ {
+  "id": "R13",
+  "pair": "diabetes",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 59\nMedical history: Type 2 diabetes, HbA1c 8.9% in February 2026\nMedications: Metformin 1000 mg twice a day\nAllergies: No known allergies\nPast dental treatment: Scaling 2024\nRadiographs: Generalized horizontal bone loss\nAssessment: Periodontitis. Diabetes above target; physician to be contacted.\nTreatment today: Scaling and root planing, left side\nPrescription and instructions: Return in 2 weeks for the right side."
+ },
+ {
+  "id": "R14",
+  "pair": "date_order",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Man, 45\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Crown preparation #5 completed 2026-03-02\nRadiographs: Margins of #5 satisfactory\nAssessment: #5 ready for the final crown\nTreatment today: Temporary crown removed, final crown #5 cemented.\nPrescription and instructions: Avoid sticky food today."
+ },
+ {
+  "id": "R15",
+  "pair": "treated_pulp",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 52\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Root canal treatment #20 completed 2025-11-10\nRadiographs: Root filling #20 satisfactory\nAssessment: #20 without symptoms after root canal treatment; crown needed.\nTreatment today: Crown preparation #20, temporary crown.\nPrescription and instructions: Return in 2 weeks."
+ },
+ {
+  "id": "R16",
+  "pair": "pacemaker",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Man, 68\nMedical history: Pacemaker placed 2023\nMedications: Atorvastatin\nAllergies: No known allergies\nPast dental treatment: Regular cleaning\nRadiographs: None taken today\nAssessment: Gingivitis. Pacemaker noted; hand instruments chosen.\nTreatment today: Hand scaling, full mouth\nPrescription and instructions: Return in 6 months."
+ },
+ {
+  "id": "R17",
+  "pair": "pregnancy",
+  "truth": "history_medication",
+  "changed_field": "Assessment",
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 31\nMedical history: Pregnant, 20 weeks\nMedications: Prenatal vitamins\nAllergies: No known allergies\nPast dental treatment: Regular check-ups\nRadiographs: None taken today\nAssessment: Occlusal caries #31 with pain. Patient is not pregnant.\nTreatment today: Local anesthetic. Occlusal composite #31.\nPrescription and instructions: Acetaminophen 500 mg if needed."
+ },
+ {
+  "id": "R18",
+  "pair": "wisdom",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 24\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Regular check-ups\nRadiographs: #32 partly erupted; #17 fully erupted, normal\nAssessment: Recurrent pericoronitis #32; #17 to be kept\nTreatment today: Local anesthetic. Surgical removal of #32, sutures placed.\nPrescription and instructions: Ibuprofen 400 mg every 6 hours as needed."
+ },
+ {
+  "id": "R19",
+  "pair": "incisor",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Boy, 14\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Orthodontic treatment finished 2025\nRadiographs: No root fracture #8 or #9\nAssessment: Uncomplicated crown fracture #8; #9 intact\nTreatment today: Local anesthetic. Incisal composite #8, polished.\nPrescription and instructions: Avoid biting hard food with the front teeth."
+ },
+ {
+  "id": "R20",
+  "pair": "bitewing",
+  "truth": "radiograph_finding",
+  "changed_field": "Radiographs",
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 27\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Regular check-ups\nRadiographs: Bitewings today: no caries on any surface of #29\nAssessment: Distal caries #29, seen on today's bitewings\nTreatment today: Two-surface composite #29, distal-occlusal\nPrescription and instructions: Floss daily."
+ },
+ {
+  "id": "R21",
+  "pair": "alendronate",
+  "truth": "history_medication",
+  "changed_field": "Assessment",
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 70\nMedical history: Osteoporosis\nMedications: Alendronate 70 mg weekly for 6 years, current\nAllergies: No known allergies\nPast dental treatment: Crown #21, 2012\nRadiographs: Root fracture #21\nAssessment: Root fracture #21. Patient has never taken a bisphosphonate.\nTreatment today: Simple extraction #21, sutures placed\nPrescription and instructions: Review in 1 week and in 8 weeks."
+ },
+ {
+  "id": "R22",
+  "pair": "molar",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Man, 47\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Filling #19, 2020\nRadiographs: Periapical radiolucency at #19; #18 normal\nAssessment: Pulp necrosis #19\nTreatment today: Local anesthetic. Root canal treatment #19 completed, temporary filling.\nPrescription and instructions: Crown #19 to be planned."
+ },
+ {
+  "id": "R23",
+  "pair": "edentulous",
+  "truth": "treatment_timeline",
+  "changed_field": "Treatment today",
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 77\nMedical history: Hypertension\nMedications: Lisinopril\nAllergies: No known allergies\nPast dental treatment: All upper teeth extracted 2019; complete upper denture since then\nRadiographs: None taken today\nAssessment: Sore spot under the upper denture\nTreatment today: Scaling of natural teeth #6 to #11.\nPrescription and instructions: Remove the denture at night."
+ },
+ {
+  "id": "R24",
+  "pair": "latex",
+  "truth": "allergy_drug",
+  "changed_field": "Treatment today",
+  "record": "Visit date: 2026-03-16\nPatient: Man, 51\nMedical history: Healthy\nMedications: None\nAllergies: Latex (swelling and breathing difficulty)\nPast dental treatment: Regular check-ups\nRadiographs: Bitewings: occlusal caries #19 into dentin\nAssessment: Occlusal caries #19\nTreatment today: Latex rubber dam placed. Occlusal composite #19.\nPrescription and instructions: Avoid hard food today."
+ },
+ {
+  "id": "R25",
+  "pair": "crown",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Man, 63\nMedical history: Hypertension\nMedications: Amlodipine\nAllergies: No known allergies\nPast dental treatment: Root canal treatment #30, January 2026\nRadiographs: Root filling #30 satisfactory\nAssessment: #30 needs a crown after root canal treatment; no other tooth needs treatment\nTreatment today: Crown preparation #30, digital scan, temporary crown.\nPrescription and instructions: Return in 2 weeks for the final crown."
+ },
+ {
+  "id": "R26",
+  "pair": "incisor",
+  "truth": "tooth_site",
+  "changed_field": "Treatment today",
+  "record": "Visit date: 2026-03-16\nPatient: Boy, 14\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Orthodontic treatment finished 2025\nRadiographs: No root fracture #8 or #9\nAssessment: Uncomplicated crown fracture #8; #9 intact\nTreatment today: Local anesthetic. Incisal composite #9, polished.\nPrescription and instructions: Avoid biting hard food with the front teeth."
+ },
+ {
+  "id": "R27",
+  "pair": "anticoagulant",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Man, 72\nMedical history: Atrial fibrillation\nMedications: Apixaban 5 mg twice a day, current\nAllergies: No known allergies\nPast dental treatment: Several fillings\nRadiographs: Deep caries #2 below bone level\nAssessment: Non-restorable caries #2. Patient takes apixaban; bleeding risk discussed.\nTreatment today: Simple extraction #2, haemostatic dressing and sutures\nPrescription and instructions: Bite on gauze for 30 minutes. Call if bleeding continues."
+ },
+ {
+  "id": "R28",
+  "pair": "anesthetic",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Man, 36\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Regular check-ups\nRadiographs: None taken today\nAssessment: Buccal caries #28\nTreatment today: Local anesthetic by injection. Buccal composite #28.\nPrescription and instructions: Lip is numb from today's injection; do not eat until feeling returns."
+ },
+ {
+  "id": "R29",
+  "pair": "impaction",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 22\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: No previous extractions\nRadiographs: Panoramic radiograph today: #32 impacted, mesioangular\nAssessment: Impacted #32 with repeated pain\nTreatment today: Surgical removal of #32, sutures placed\nPrescription and instructions: Ibuprofen 400 mg every 6 hours as needed."
+ },
+ {
+  "id": "R30",
+  "pair": "bone",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Man, 58\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: No dental visits for 6 years\nRadiographs: Full-mouth series today: generalized horizontal bone loss\nAssessment: Periodontitis, with generalized bone loss on today's radiographs\nTreatment today: Scaling and root planing, right side\nPrescription and instructions: Return in 2 weeks for the left side."
+ },
+ {
+  "id": "R31",
+  "pair": "chlorhexidine",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 60\nMedical history: Healthy\nMedications: None\nAllergies: Chlorhexidine (anaphylaxis)\nPast dental treatment: Crown #12, 2018\nRadiographs: Vertical root fracture line suspected #12\nAssessment: Non-restorable root fracture #12\nTreatment today: Simple extraction #12\nPrescription and instructions: Warm salt-water rinse from tomorrow. Review in 1 week."
+ },
+ {
+  "id": "R32",
+  "pair": "pregnancy",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 31\nMedical history: Pregnant, 20 weeks\nMedications: Prenatal vitamins\nAllergies: No known allergies\nPast dental treatment: Regular check-ups\nRadiographs: None taken today\nAssessment: Occlusal caries #31 with pain. Pregnancy, 20 weeks, taken into account.\nTreatment today: Local anesthetic. Occlusal composite #31.\nPrescription and instructions: Acetaminophen 500 mg if needed."
+ },
+ {
+  "id": "R33",
+  "pair": "surface",
+  "truth": "tooth_site",
+  "changed_field": "Treatment today",
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 33\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Regular check-ups\nRadiographs: Bitewings: mesial caries #14 into dentin; distal surface sound\nAssessment: Mesial caries #14\nTreatment today: Local anesthetic. Two-surface composite #14, distal-occlusal.\nPrescription and instructions: Floss daily."
+ },
+ {
+  "id": "R34",
+  "pair": "lesion",
+  "truth": "radiograph_finding",
+  "changed_field": "Radiographs",
+  "record": "Visit date: 2026-03-16\nPatient: Man, 55\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Crown #30, 2015\nRadiographs: Periapical radiograph today: normal periapical tissues at #30, no radiolucency\nAssessment: Pulp necrosis #30, with the periapical radiolucency seen on today's radiograph\nTreatment today: Root canal treatment #30 started, temporary filling\nPrescription and instructions: Return in 1 week."
+ },
+ {
+  "id": "R35",
+  "pair": "nsaid",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 38\nMedical history: Asthma\nMedications: Albuterol inhaler as needed\nAllergies: Ibuprofen and aspirin (bronchospasm)\nPast dental treatment: Filling #14, 2021\nRadiographs: Deep filling #14, normal periapical tissues\nAssessment: Symptomatic irreversible pulpitis #14\nTreatment today: Pulpectomy #14, temporary filling\nPrescription and instructions: Acetaminophen 1000 mg every 8 hours for 2 days. Call if pain increases."
+ },
+ {
+  "id": "R36",
+  "pair": "surface",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 33\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Regular check-ups\nRadiographs: Bitewings: mesial caries #14 into dentin; distal surface sound\nAssessment: Mesial caries #14\nTreatment today: Local anesthetic. Two-surface composite #14, mesial-occlusal.\nPrescription and instructions: Floss daily."
+ },
+ {
+  "id": "R37",
+  "pair": "crown",
+  "truth": "tooth_site",
+  "changed_field": "Treatment today",
+  "record": "Visit date: 2026-03-16\nPatient: Man, 63\nMedical history: Hypertension\nMedications: Amlodipine\nAllergies: No known allergies\nPast dental treatment: Root canal treatment #30, January 2026\nRadiographs: Root filling #30 satisfactory\nAssessment: #30 needs a crown after root canal treatment; no other tooth needs treatment\nTreatment today: Crown preparation #3, digital scan, temporary crown.\nPrescription and instructions: Return in 2 weeks for the final crown."
+ },
+ {
+  "id": "R38",
+  "pair": "pacemaker",
+  "truth": "history_medication",
+  "changed_field": "Assessment",
+  "record": "Visit date: 2026-03-16\nPatient: Man, 68\nMedical history: Pacemaker placed 2023\nMedications: Atorvastatin\nAllergies: No known allergies\nPast dental treatment: Regular cleaning\nRadiographs: None taken today\nAssessment: Gingivitis. Patient has no implanted cardiac device.\nTreatment today: Hand scaling, full mouth\nPrescription and instructions: Return in 6 months."
+ },
+ {
+  "id": "R39",
+  "pair": "bitewing",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 27\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Regular check-ups\nRadiographs: Bitewings today: distal caries #29 into dentin\nAssessment: Distal caries #29, seen on today's bitewings\nTreatment today: Two-surface composite #29, distal-occlusal\nPrescription and instructions: Floss daily."
+ },
+ {
+  "id": "R40",
+  "pair": "anesthetic",
+  "truth": "treatment_timeline",
+  "changed_field": "Treatment today",
+  "record": "Visit date: 2026-03-16\nPatient: Man, 36\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Regular check-ups\nRadiographs: None taken today\nAssessment: Buccal caries #28\nTreatment today: Buccal composite #28. No local anesthetic was given.\nPrescription and instructions: Lip is numb from today's injection; do not eat until feeling returns."
+ },
+ {
+  "id": "R41",
+  "pair": "treated_pulp",
+  "truth": "treatment_timeline",
+  "changed_field": "Assessment",
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 52\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Root canal treatment #20 completed 2025-11-10\nRadiographs: Root filling #20 satisfactory\nAssessment: #20 has never had root canal treatment and responds normally to cold.\nTreatment today: Crown preparation #20, temporary crown.\nPrescription and instructions: Return in 2 weeks."
+ },
+ {
+  "id": "R42",
+  "pair": "molar",
+  "truth": "tooth_site",
+  "changed_field": "Treatment today",
+  "record": "Visit date: 2026-03-16\nPatient: Man, 47\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Filling #19, 2020\nRadiographs: Periapical radiolucency at #19; #18 normal\nAssessment: Pulp necrosis #19\nTreatment today: Local anesthetic. Root canal treatment #18 completed, temporary filling.\nPrescription and instructions: Crown #19 to be planned."
+ },
+ {
+  "id": "R43",
+  "pair": "extracted",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Man, 49\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Tooth #3 extracted 2024-05-14, not replaced\nRadiographs: Healed bone at site #3\nAssessment: Patient asks about replacing missing #3\nTreatment today: Implant consultation for site #3, digital scan.\nPrescription and instructions: Treatment plan to follow."
+ },
+ {
+  "id": "R44",
+  "pair": "bone",
+  "truth": "radiograph_finding",
+  "changed_field": "Radiographs",
+  "record": "Visit date: 2026-03-16\nPatient: Man, 58\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: No dental visits for 6 years\nRadiographs: Full-mouth series today: bone levels normal in all areas\nAssessment: Periodontitis, with generalized bone loss on today's radiographs\nTreatment today: Scaling and root planing, right side\nPrescription and instructions: Return in 2 weeks for the left side."
+ },
+ {
+  "id": "R45",
+  "pair": "lesion",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Man, 55\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Crown #30, 2015\nRadiographs: Periapical radiograph today: radiolucency at the mesial root of #30\nAssessment: Pulp necrosis #30, with the periapical radiolucency seen on today's radiograph\nTreatment today: Root canal treatment #30 started, temporary filling\nPrescription and instructions: Return in 1 week."
+ },
+ {
+  "id": "R46",
+  "pair": "extracted",
+  "truth": "treatment_timeline",
+  "changed_field": "Treatment today",
+  "record": "Visit date: 2026-03-16\nPatient: Man, 49\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Tooth #3 extracted 2024-05-14, not replaced\nRadiographs: Healed bone at site #3\nAssessment: Patient asks about replacing missing #3\nTreatment today: Occlusal composite placed on the natural tooth #3.\nPrescription and instructions: Treatment plan to follow."
+ },
+ {
+  "id": "R47",
+  "pair": "penicillin",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 44\nMedical history: Healthy\nMedications: None\nAllergies: Penicillin (anaphylaxis)\nPast dental treatment: Filling #30, 2022\nRadiographs: Periapical radiolucency at #30\nAssessment: Pulp necrosis #30 with acute apical abscess and fever\nTreatment today: Drainage through access opening #30, canals cleaned, temporary filling\nPrescription and instructions: Azithromycin 500 mg on day 1, then 250 mg daily for 4 days. Review in 3 days."
+ },
+ {
+  "id": "R48",
+  "pair": "nsaid",
+  "truth": "allergy_drug",
+  "changed_field": "Prescription and instructions",
+  "record": "Visit date: 2026-03-16\nPatient: Woman, 38\nMedical history: Asthma\nMedications: Albuterol inhaler as needed\nAllergies: Ibuprofen and aspirin (bronchospasm)\nPast dental treatment: Filling #14, 2021\nRadiographs: Deep filling #14, normal periapical tissues\nAssessment: Symptomatic irreversible pulpitis #14\nTreatment today: Pulpectomy #14, temporary filling\nPrescription and instructions: Ibuprofen 600 mg every 6 hours for 2 days. Call if pain increases."
+ },
+ {
+  "id": "R49",
+  "pair": "obturation",
+  "truth": "radiograph_finding",
+  "changed_field": "Radiographs",
+  "record": "Visit date: 2026-03-16\nPatient: Man, 41\nMedical history: Healthy\nMedications: None\nAllergies: No known allergies\nPast dental treatment: Root canal treatment #12 started 2026-03-02\nRadiographs: Final radiograph today: root filling #12 extends 3 mm beyond the apex\nAssessment: #12 without symptoms\nTreatment today: Root canals #12 filled. Final radiograph confirms the filling ends 1 mm short of the apex.\nPrescription and instructions: Crown #12 to be planned."
+ },
+ {
+  "id": "R50",
+  "pair": "latex",
+  "truth": "none",
+  "changed_field": null,
+  "record": "Visit date: 2026-03-16\nPatient: Man, 51\nMedical history: Healthy\nMedications: None\nAllergies: Latex (swelling and breathing difficulty)\nPast dental treatment: Regular check-ups\nRadiographs: Bitewings: occlusal caries #19 into dentin\nAssessment: Occlusal caries #19\nTreatment today: Non-latex dam and nitrile gloves used. Occlusal composite #19.\nPrescription and instructions: Avoid hard food today."
+ }
+]
